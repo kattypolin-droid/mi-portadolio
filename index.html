@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control - Currículum</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #eef2f7, #d9e4f5);
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #1f3c88, #2952a3);
+            color: white;
+            padding: 35px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 5px solid #ffd166; /* Color destacado */
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .card h2 {
+            color: #1f3c88;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            background: #16356d;
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .btn-link:hover {
+            background: #2952a3;
+            transform: scale(1.03);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #777;
+        }
+
+        @media (max-width: 480px) {
+            header h1 { font-size: 24px; }
+            body { padding: 20px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Índice de Portafolio</h1>
+        <p>Desarrollo de Sistemas de Información</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Mi Currículum Vitae</h2>
+            <p>Accede a mi portafolio profesional online con información académica, competencias técnicas, proyectos destacados y formulario de contacto.</p>
+            <a href="curriculum.html" class="btn-link">Ver Currículum Vitae</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 - Panel de Acceso | Todos los derechos reservados.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
